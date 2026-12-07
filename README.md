@@ -1,2 +1,11 @@
-# book-club
-A little digital home for our book club
+# Book Club
+
+Статический сайт книжного клуба, опубликованный через GitHub Pages.
+
+Всё наполнение — дата ближайшей встречи, книги, библиотека и список желаний — хранится в объекте `window.BOOKCLUB` в начале `index.html`.
+
+Локальный запус:
+
+```bash
+python3 -m http.server 4173
+```
